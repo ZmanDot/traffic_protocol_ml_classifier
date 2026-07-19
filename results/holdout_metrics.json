@@ -1,0 +1,9 @@
+{
+  "best_model": "logreg",
+  "accuracy": 0.9287,
+  "macro_f1": 0.9345,
+  "weighted_f1": 0.9287,
+  "classes": ["DNS", "HTTP", "QUIC", "TLS"],
+  "test_flows": 1893
+}
+

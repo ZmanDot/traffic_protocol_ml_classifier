@@ -1,0 +1,6 @@
+class,precision,recall,f1_score,support
+DNS,0.98,0.97,0.97,446
+HTTP,0.92,0.89,0.90,580
+QUIC,0.95,0.96,0.96,294
+TLS,0.89,0.92,0.91,573
+

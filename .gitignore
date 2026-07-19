@@ -1,0 +1,23 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Private or heavy data artifacts
+data/raw/
+data/interim/
+data/processed/
+*.pcap
+*.pcapng
+*.pcap.gz
+*.pcapng.gz
+*.tgz
+*.tar.gz
+*.pkl
+*.pickle
+*.joblib
+trained_models/*
+!trained_models/.gitkeep
+

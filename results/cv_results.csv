@@ -1,0 +1,5 @@
+model,accuracy,macro_f1,accuracy_std,macro_f1_std
+logreg,0.8478,0.7397,0.0766,0.0413
+catboost,0.7996,0.7092,0.1203,0.0615
+random_forest,0.7930,0.7003,0.1298,0.0640
+
